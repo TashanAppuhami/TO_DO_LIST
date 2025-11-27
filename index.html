@@ -5,31 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="bootstrap.css ">
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <table>
-        <tr>
-            <td>Date</td>
-            <td><input type="date" id="datePicker"></td>
-        </tr>
-        <tr>
-            <td>Time</td>
-            <td><input type="time" id="timePlacement"></td>
-        </tr>
-        <tr>
-            <td>Your Plan</td>
-            <td><input type="text" id="txtInput"></td>
-        </tr>
+    <div class="card container col-5 mt-5 p-5 bg-light shadow-lg font-weight-bold">
+        <h1 class="text-center mb-4">My Daily Planner</h1>
+        <table>
+            <tr>
+                <td>Date</td>
+                <td><input type="date" id="datePicker"></td>
+                <td>Time</td>
+                <td><input type="time" id="timePlacement"></td>
+            </tr>
+            <tr class="">
+                <td>Your Plan</td>
+                <td><input type="text" id="txtInput"></td>
+            </tr>
+        </table>
+        
+        <input type="button" id="AddPlan" value="Add Plan" onclick="test()" class="btn btn-primary mt-3">
+
+    </div>
+    
+    <div class="container col-6">
+        <br><br>
+        <table id="tblMyPlans" class="table table-bordered" border="1">
+    </div>
     </table>
-    <br>
-    <input type="button" id="AddPlan" value="Add Plan" onclick="test()">
 
-    <table id="tblMyPlans">
-
-    </table>
-
-<script src="app.js"></script>
+    <script src="app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </body>
 
 </html>
